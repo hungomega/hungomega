@@ -22,7 +22,7 @@
 - 💥 TOEIC 570 (03/2026)
 - 💻 F8 Frontend Web Development Certificate (11/2026)
 - 💻 F8 Fullstack Node.js Web Development Certificate (02/2027)
-
+- 🇯🇵 Japanese Language Proficiency Test (JLPT) N3 (07/2028)
 ---
 
 ## 🛠️ Tech Stack (02/2027)
