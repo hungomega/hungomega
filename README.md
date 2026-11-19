@@ -3,7 +3,7 @@
 <p align="center">
   🎓 PTIT 2023–2028 | Computer Electronics Engineering<br>
   🏡 Ha Dong, Hanoi, Vietnam<br>
-  ❤️ Web Frontend & Embedded Software<br>
+  ❤️ Web Frontend  <br>
   💥 Learning Node.js Fullstack
 </p>
 
